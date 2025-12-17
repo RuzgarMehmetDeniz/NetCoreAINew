@@ -79,4 +79,4 @@ class Program
         Console.WriteLine($"🎈 Görsel başarıyla oluşturuldu ve kaydedildi: {fileName}");
     }
 }
-//denemeeeee
+//denemeeeeeasdasdsa
