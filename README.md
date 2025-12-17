@@ -6,6 +6,26 @@ Bu repository, C# ve .NET teknolojileri kullanılarak geliştirilen ve farklı Y
 
 Her klasör, bağımsız bir mini proje olacak şekilde yapılandırılmıştır. Bu yaklaşım sayesinde projeler ayrı ayrı incelenebilir, doğrudan çalıştırılabilir ve benzer ihtiyaçlar için referans niteliğinde kullanılabilir.
 
+
+---
+
+## 🛠 Kullanılan Teknolojiler
+
+* **C#**
+* **.NET / .NET Core**
+* **REST API**
+* **AI & NLP servisleri**
+
+---
+
+## 🎯 Amaç
+
+Bu repo;
+
+* AI entegrasyonlarını öğrenmek
+* C# ile gerçek senaryolar geliştirmek
+* Portföy oluşturmak
+
 ---
 
 ## 📂 Proje Yapısı
@@ -100,26 +120,6 @@ Aşağıda yer alan her proje, farklı bir AI kullanım senaryosunu temsil eder:
 * Önceki projelerin birleşimi
 * Gerçek hayata yakın senaryo
 
----
-
-## 🛠 Kullanılan Teknolojiler
-
-* **C#**
-* **.NET / .NET Core**
-* **REST API**
-* **AI & NLP servisleri**
-
----
-
-## 🎯 Amaç
-
-Bu repo;
-
-* AI entegrasyonlarını öğrenmek
-* C# ile gerçek senaryolar geliştirmek
-* Portföy oluşturmak
-
----
 # ![Proje20](https://github.com/user-attachments/assets/072dc4af-d6af-4bb3-8560-fe292fc4b91a)
 # ![Proje19](https://github.com/user-attachments/assets/893d5d53-c797-4ded-9633-989814cca629)
 # ![Proje17](https://github.com/user-attachments/assets/175c963f-24f7-45c1-822b-c44657197cfe)
