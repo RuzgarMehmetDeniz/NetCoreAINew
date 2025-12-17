@@ -12,7 +12,7 @@ class Program
         Console.Write("Text to Image: ");
         string prompt = Console.ReadLine();
 
-        string token = Environment.GetEnvironmentVariable("MY_API_TOKEN");
+        string token = Environment.GetEnvironmentVariable("OPENAI_API_KEY");
         string apiUrl = "https://api.replicate.com/v1/predictions";
 
         var requestBody = new
